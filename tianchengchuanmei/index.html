@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天橙传媒影视制作_企业宣传片拍摄制作_广告视频制作公司</title>
+<meta name="description" content="天橙传媒影视制作专注企业宣传片、广告片、短视频与纪实影像，提供从创意策划、拍摄到后期包装的一站式影视制作服务。">
+<meta name="keywords" content="天橙传媒影视制作,宣传片拍摄,广告视频制作,短视频拍摄,影视后期制作">
+<meta name="author" content="天橙传媒">
+<link rel="canonical" href="https://www.tiancheng-media.example/">
+<meta property="og:title" content="天橙传媒影视制作_企业宣传片拍摄制作_广告视频制作公司">
+<meta property="og:description" content="天橙传媒影视制作专注企业宣传片、广告片、短视频与纪实影像，提供一站式影视制作服务。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --orange:#f47b1f;
+    --orange-deep:#d55f09;
+    --ink:#1c2230;
+    --ink-soft:#4b5563;
+    --line:#e6e9f0;
+    --bg:#f7f8fb;
+    --card:#ffffff;
+    --teal:#0f8b8d;
+    --radius:16px;
+    --shadow:0 8px 30px rgba(28,34,48,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;margin:0;padding:0;}
+  h1,h2,h3{margin:0 0 .6em;line-height:1.3;font-weight:700;letter-spacing:.01em;}
+  p{margin:0 0 1em;}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.2rem;}
+
+  /* 头部 */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px;}
+  .logo{
+    font-size:1.25rem;font-weight:800;letter-spacing:.04em;
+    display:flex;align-items:center;gap:.5rem;color:var(--ink);
+  }
+  .logo .dot{
+    width:14px;height:14px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,#ffb066,var(--orange) 60%,var(--orange-deep));
+    box-shadow:0 0 0 4px rgba(244,123,31,.16);
+    flex:0 0 auto;
+  }
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    padding:.45rem .7rem;font-size:1.05rem;color:var(--ink);cursor:pointer;
+  }
+  nav.primary ul{display:flex;gap:.4rem;flex-wrap:wrap;}
+  nav.primary a{
+    display:block;padding:.5rem .85rem;border-radius:10px;
+    color:var(--ink-soft);font-weight:600;font-size:.95rem;
+    transition:background .2s,color .2s;
+  }
+  nav.primary a:hover,nav.primary a:focus-visible{background:#fff1e4;color:var(--orange-deep);outline:none;}
+  nav.primary a.active{color:var(--orange-deep);background:#fff1e4;}
+
+  /* 首屏 */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#1c2230 0%,#2a3550 55%,#3a2a1f 100%);
+    color:#fff;
+    padding:5.5rem 0 4.5rem;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -55% 40%;height:70vh;
+    background:radial-gradient(circle at 50% 50%,rgba(244,123,31,.42),transparent 65%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:2;}
+  .hero h1{font-size:clamp(1.9rem,4.2vw,3rem);letter-spacing:.01em;}
+  .hero h1 em{font-style:normal;color:#ffb066;}
+  .hero p.lead{color:#d8dce6;font-size:1.05rem;max-width:46ch;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+    padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--orange),var(--orange-deep));color:#fff;box-shadow:0 10px 24px rgba(213,95,9,.34);}
+  .btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 14px 30px rgba(213,95,9,.42);}
+  .btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:rgba(255,255,255,.06);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.16);}
+  .hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.4);}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2rem;color:#e8ebf2;}
+  .hero-stats b{display:block;font-size:1.6rem;color:#ffb066;}
+  .hero-stats span{font-size:.85rem;color:#aeb6c6;}
+
+  /* 通用 section */
+  section{padding:4.2rem 0;}
+  .section-head{max-width:62ch;margin-bottom:2.2rem;}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+    color:var(--orange-deep);background:#fff1e4;padding:.28rem .8rem;border-radius:999px;margin-bottom:.8rem;
+  }
+  h2{font-size:clamp(1.45rem,2.6vw,2rem);}
+  .section-head p{color:var(--ink-soft);margin:0;}
+
+  /* 服务卡片 */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:var(--shadow);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 40px rgba(28,34,48,.13);border-color:#ffd9b8;}
+  .card .ico{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:#fff1e4;color:var(--orange-deep);font-size:1.3rem;margin-bottom:.9rem;
+  }
+  .card h3{font-size:1.1rem;margin-bottom:.5rem;}
+  .card p{color:var(--ink-soft);font-size:.95rem;margin:0;}
+  .card .tags{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem;}
+  .tag{font-size:.75rem;color:var(--teal);background:#e6f4f4;border-radius:999px;padding:.2rem .65rem;}
+
+  /* 作品筛选 */
+  .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center;}
+  .filter-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.45rem 1rem;font-size:.9rem;color:var(--ink-soft);cursor:pointer;
+    font-weight:600;transition:all .18s;
+  }
+  .filter-btn:hover{border-color:#ffc99a;color:var(--orange-deep);}
+  .filter-btn[aria-pressed="true"]{background:linear-gradient(135deg,var(--orange),var(--orange-deep));color:#fff;border-color:transparent;}
+  .works{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem;}
+  .work{
+    background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+    display:flex;flex-direction:column;
+  }
+  .work:hover{transform:translateY(-6px);box-shadow:0 18px 42px rgba(28,34,48,.15);}
+  .work .thumb{position:relative;overflow:hidden;}
+  .work .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+  .work:hover .thumb img{transform:scale(1.06);}
+  .work .thumb .badge{
+    position:absolute;left:.8rem;top:.8rem;background:rgba(28,34,48,.78);color:#fff;
+    font-size:.74rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+  }
+  .work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+  .work-body h3{font-size:1.02rem;margin:0;}
+  .work-body p{color:var(--ink-soft);font-size:.9rem;margin:0;}
+  .work-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .8rem;
+    font-size:.85rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+    transition:all .18s;
+  }
+  .like-btn:hover{border-color:#ffc99a;color:var(--orange-deep);}
+  .like-btn[aria-pressed="true"]{background:#fff1e4;border-color:#ffc99a;color:var(--orange-deep);font-weight:700;}
+  .empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* 流程 */
+  .timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:step;}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;
+    box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+  }
+  .step:hover{border-color:#ffd9b8;transform:translateY(-4px);}
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-weight:800;font-size:.9rem;color:#fff;
+    background:linear-gradient(135deg,var(--orange),var(--orange-deep));
+    border-radius:10px;padding:.2rem .55rem;display:inline-block;margin-bottom:.6rem;
+  }
+  .step h3{font-size:1.02rem;}
+  .step p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+  /* 数据与实景 */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+  .about-figure img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+  .kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.4rem;}
+  .kpi{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);}
+  .kpi b{display:block;font-size:1.5rem;color:var(--orange-deep);}
+  .kpi span{font-size:.85rem;color:var(--ink-soft);}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:840px;}
+  details.faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+    box-shadow:var(--shadow);transition:border-color .2s;
+  }
+  details.faq-item[open]{border-color:#ffd9b8;}
+  details.faq-item summary{
+    cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;font-size:.98rem;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  details.faq-item summary::-webkit-details-marker{display:none;}
+  details.faq-item summary::after{content:"＋";color:var(--orange-deep);font-weight:800;transition:transform .2s;}
+  details.faq-item[open] summary::after{content:"－";}
+  details.faq-item .answer{padding:0 0 .9rem;color:var(--ink-soft);font-size:.94rem;}
+
+  /* 行动区 */
+  .cta{
+    background:linear-gradient(135deg,#1c2230,#2f3b58);
+    color:#fff;border-radius:24px;padding:2.6rem;display:grid;
+    grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  }
+  .cta h2{margin-bottom:.6rem;}
+  .cta p{color:#cfd6e3;margin:0;}
+  .contact-card{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+    border-radius:16px;padding:1.4rem;display:grid;gap:.7rem;
+  }
+  .contact-card .row{display:flex;justify-content:space-between;gap:1rem;font-size:.95rem;color:#e7ebf3;border-bottom:1px dashed rgba(255,255,255,.18);padding-bottom:.55rem;}
+  .contact-card .row:last-child{border-bottom:none;padding-bottom:0;}
+  .contact-card span:first-child{color:#9fa9bc;}
+
+  /* 页脚 */
+  footer{background:#141a26;color:#9aa4b6;padding:3rem 0 2rem;font-size:.9rem;}
+  .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem;}
+  .footer-brand strong{color:#fff;font-size:1.1rem;display:block;margin-bottom:.6rem;}
+  footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem;}
+  footer li{margin-bottom:.45rem;}
+  footer a:hover{color:#ffb066;}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;}
+
+  /* 工具条 */
+  .toolbar{position:fixed;right:1rem;bottom:1.4rem;display:flex;flex-direction:column;gap:.6rem;z-index:60;}
+  .tool-btn{
+    width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;
+    box-shadow:var(--shadow);cursor:pointer;font-size:1rem;color:var(--ink);
+    display:grid;place-items:center;transition:transform .18s,background .18s,color .18s;
+  }
+  .tool-btn:hover,.tool-btn:focus-visible{background:var(--orange);color:#fff;transform:translateY(-2px);outline:none;}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:rgba(28,34,48,.94);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 响应式 */
+  @media (max-width:980px){
+    .hero-grid,.about-grid,.cta{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    section{padding:3rem 0;}
+    .hero{padding:3.6rem 0 3rem;}
+    .nav-toggle{display:block;}
+    nav.primary{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 30px rgba(28,34,48,.12);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+    }
+    nav.primary.open{max-height:340px;}
+    nav.primary ul{flex-direction:column;padding:.6rem 1.2rem 1rem;gap:.15rem;}
+    nav.primary a{padding:.7rem .5rem;}
+    .hero-stats{gap:1.2rem;}
+    .kpis{grid-template-columns:1fr 1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    .cta{padding:1.8rem;}
+    .toolbar{right:.7rem;bottom:.9rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <div class="logo" aria-label="天橙传媒影视制作"><span class="dot" aria-hidden="true"></span>天橙传媒影视制作</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航">☰ 菜单</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">制作服务</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#about">关于团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">品牌影像 · 全案制作</span>
+        <h1 id="heroTitle">天橙传媒影视制作，让品牌故事被<em>看见</em></h1>
+        <p class="lead">从天橙传媒影视制作的创意策划到现场拍摄与后期包装，我们为成长型品牌、上市企业与消费品牌提供可持续的影像资产。企业宣传片、广告片、短视频与人物纪实，交付的每一帧都经得起放大观看。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约项目沟通</a>
+          <a class="btn btn-ghost" href="#works">查看代表作品</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12年</b><span>影像制作经验</span></div>
+          <div><b>680+</b><span>交付影像项目</span></div>
+          <div><b>36人</b><span>内部制作团队</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80" alt="天橙传媒影视制作团队在摄影棚内架设摄影机与灯光进行品牌宣传片拍摄" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">制作服务</span>
+        <h2 id="servicesTitle">一条完整的影像生产线，覆盖品牌传播全场景</h2>
+        <p>天橙传媒影视制作以“策略先行、画面可信、交付稳定”为标准，按项目类型配置导演、摄影、灯光、美术与后期小组，从需求梳理到成片上线一站完成。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>企业宣传片</h3>
+          <p>围绕企业发展脉络与核心能力，构建有说服力的叙事结构，用于官网首页、招商路演与展会循环播放。</p>
+          <div class="tags"><span class="tag">品牌形象</span><span class="tag">招商路演</span><span class="tag">4K交付</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📣</div>
+          <h3>广告片与TVC</h3>
+          <p>从创意分镜到成片调色，输出符合投放平台规范的电视广告、信息流广告与户外大屏版本。</p>
+          <div class="tags"><span class="tag">创意分镜</span><span class="tag">多版本裁切</span><span class="tag">投放规范</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>短视频与内容栏目</h3>
+          <p>设计可长期更新的内容栏目，统一视觉调性与节奏，帮助品牌在社交平台建立稳定的辨识度。</p>
+          <div class="tags"><span class="tag">栏目化</span><span class="tag">竖版适配</span><span class="tag">批量生产</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎨</div>
+          <h3>影视后期与包装</h3>
+          <p>剪辑、调色、三维动效、声音设计与字幕包装，处理素材并做成片精细打磨，确保质感一致。</p>
+          <div class="tags"><span class="tag">调色</span><span class="tag">三维动效</span><span class="tag">混音</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">代表作品</span>
+        <h2 id="worksTitle">按类型挑选，看看天橙传媒影视制作的完成度</h2>
+        <p>以下为近年交付的部分项目。点击分类标签可筛选，也可以为喜欢的作品点一个大拇指。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品分类筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="corp" aria-pressed="false">企业宣传片</button>
+        <button class="filter-btn" data-filter="ad" aria-pressed="false">广告片</button>
+        <button class="filter-btn" data-filter="short" aria-pressed="false">短视频</button>
+        <button class="filter-btn" data-filter="doc" aria-pressed="false">人物纪实</button>
+      </div>
+
+      <div class="works" id="worksGrid">
+        <article class="work" data-cat="corp">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="天橙传媒影视制作为智能装备企业拍摄生产车间宣传片现场" loading="lazy" width="800" height="500">
+            <span class="badge">企业宣传片</span>
+          </div>
+          <div class="work-body">
+            <h3>智能装备制造企业形象片</h3>
+            <p>以一条精密产线为主轴，串联研发、制造与交付三幕，用实拍细节替代空泛旁白。</p>
+            <div class="work-meta">
+              <span class="tag">4K · 6分钟</span>
+              <button class="like-btn" aria-pressed="false">👍 <span class="count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="ad">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=80" alt="天橙传媒影视制作在摄影棚完成饮品广告片拍摄与灯光布置" loading="lazy" width="800" height="500">
+            <span class="badge">广告片</span>
+          </div>
+          <div class="work-body">
+            <h3>气泡饮品夏季上新TVC</h3>
+            <p>棚拍结合高速摄影，强调气泡与冰块的瞬间质感，同步输出15秒与30秒投放版本。</p>
+            <div class="work-meta">
+              <span class="tag">高速摄影</span>
+              <button class="like-btn" aria-pressed="false">👍 <span class="count">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="short">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80" alt="天橙传媒影视制作团队用便携设备拍摄竖版短视频内容" loading="lazy" width="800" height="500">
+            <span class="badge">短视频</span>
+          </div>
+          <div class="work-body">
+            <h3>城市生活品牌内容栏目</h3>
+            <p>一季12期统一节奏与视觉模板，竖版优先、横版复用，让内容更新保持稳定产能。</p>
+            <div class="work-meta">
+              <span class="tag">栏目化</span>
+              <button class="like-btn" aria-pressed="false">👍 <span class="count">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="天橙传媒影视制作在户外跟拍人物纪实短片" loading="lazy" width="800" height="514">
+            <span class="badge">人物纪实</span>
+          </div>
+          <div class="work-body">
+            <h3>手作匠人影像纪实</h3>
+            <p>三个月跟拍记录一位手工匠人的日常，以长镜头与同期声保留真实的手部细节。</p>
+            <div class="work-meta">
+              <span class="tag">纪实 · 9分钟</span>
+              <button class="like-btn" aria-pressed="false">👍 <span class="count">152</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="corp">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="天橙传媒影视制作拍摄企业办公场景与员工工作状态" loading="lazy" width="800" height="500">
+            <span class="badge">企业宣传片</span>
+          </div>
+          <div class="work-body">
+            <h3>科技公司年度品牌影片</h3>
+            <p>以真实员工访谈为线索，配合数据可视化动效，呈现技术团队的工作方式与协作节奏。</p>
+            <div class="work-meta">
+              <span class="tag">访谈 + 动效</span>
+              <button class="like-btn" aria-pressed="false">👍 <span class="count">61</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="ad">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=80" alt="天橙传媒影视制作在影院环境拍摄品牌广告素材" loading="lazy" width="800" height="500">
+            <span class="badge">广告片</span>
+          </div>
+          <div class="work-body">
+            <h3>人文地产城市主题广告</h3>
+            <p>傍晚蓝调时刻集中拍摄城市天际线，强调建筑与人的日常关系，减少夸张特效。</p>
+            <div class="work-meta">
+              <span class="tag">城市主题</span>
+              <button class="like-btn" aria-pressed="false">👍 <span class="count">83</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">该分类下暂时没有可展示的作品，切换到其他分类看看吧。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">制作流程</span>
+        <h2 id="processTitle">六个环节，把创意稳稳落到成片</h2>
+        <p>天橙传媒影视制作把复杂项目拆成可确认的节点，每个阶段有明确交付物，减少沟通反复，也便于预算与档期控制。</p>
+      </div>
+      <div class="timeline">
+        <article class="step">
+          <h3>需求梳理</h3>
+          <p>与品牌方确认传播目标、使用场景与受众，形成一页式项目简报。</p>
+        </article>
+        <article class="step">
+          <h3>创意策划</h3>
+          <p>输出叙事结构与文案脚本，配套参考影片，先统一方向再进入制作。</p>
+        </article>
+        <article class="step">
+          <h3>分镜与勘景</h3>
+          <p>细化镜头语言，实地确认场地、光线时段与设备进场条件。</p>
+        </article>
+        <article class="step">
+          <h3>现场拍摄</h3>
+          <p>导演、摄影、灯光与制片分开协作，按镜头表推进并现场回看。</p>
+        </article>
+        <article class="step">
+          <h3>后期制作</h3>
+          <p>粗剪定结构，精剪调节奏，调色与动效、混音按顺序叠加。</p>
+        </article>
+        <article class="step">
+          <h3>交付上线</h3>
+          <p>输出多规格成片与原始素材，配合平台压缩参数完成上传。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于团队</span>
+        <h2 id="aboutTitle">一支稳定磨合的影像团队，比单次灵感更重要</h2>
+        <p>天橙传媒影视制作的成员来自广告、纪录片与商业摄影领域，擅长在预算与档期之内做出可信的画面表达。我们坚持前期充分沟通，也坚持在后期把细节处理干净。</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80" alt="天橙传媒影视制作后期机房中剪辑师正在调色与剪辑项目素材" loading="lazy" width="900" height="675">
+        </figure>
+        <div>
+          <p>团队内部保留完整制作职能：导演组负责叙事判断，摄影灯光组负责画面质感，后期组负责节奏与包装，制片组负责档期、场地与预算。这种配置让天橙传媒影视制作在应对临时调整时仍能保持交付稳定。</p>
+          <p>我们服务过的客户覆盖制造、科技、消费零售与文旅行业。不少合作从一支企业在宣传片开始，逐步延伸到年度多期内容更新。</p>
+          <div class="kpis">
+            <div class="kpi"><b>680+</b><span>累计交付影视项目</span></div>
+            <div class="kpi"><b>93%</b><span>客户复购或转介绍</span></div>
+            <div class="kpi"><b>36人</b><span>内部制作与技术团队</span></div>
+            <div class="kpi"><b>7天</b><span>常规项目最快交付周期</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于天橙传媒影视制作的常见疑问</h2>
+        <p>以下问题整理自客户在项目沟通中的高频提问，方便你在准备需求前先有一个基本判断。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>一支企业宣传片通常需要多长时间？</summary>
+          <div class="answer">常规流程为四周左右：需求与脚本一周，拍摄一至两天，后期剪辑与调色约两到三周。若涉及多城市拍摄或三维动效，建议预留五到六周档期，避免后期压缩影响成片质量。</div>
+        </details>
+        <details class="faq-item">
+          <summary>拍摄预算主要由哪些部分构成？</summary>
+          <div class="answer">预算一般分为前期策划、现场拍摄执行与后期制作三段。拍摄段与团队规模、设备档次、场地费用和拍摄天数直接相关；后期段取决于时长、动效数量与调色要求。我们会在简报确认后给出分项报价，方便逐项取舍。</div>
+        </details>
+        <details class="faq-item">
+          <summary>能不能只用现有素材做后期包装？</summary>
+          <div class="answer">可以。天橙传媒影视制作的后期组支持素材整理、重新剪辑、调色、配乐与字幕包装。若原始素材存在画质或收音问题，我们会提前评估可行性并给出替代方案，避免成片出现明显短板。</div>
+        </details>
+        <details class="faq-item">
+          <summary>成片可以交付哪些格式与比例？</summary>
+          <div class="answer">默认交付4K与1080P横版成片，同时按需输出16:9、9:16、1:1多比例版本，并提供各平台上传所需的压缩参数，帮助品牌在官网、社交平台和大屏场景里直接使用。</div>
+        </details>
+        <details class="faq-item">
+          <summary>合作过程中如何确认修改意见？</summary>
+          <div class="answer">粗剪与精剪阶段各安排一次集中反馈，由品牌方汇总内部意见后统一回复，我们据此完成修改。这样能保证叙事方向尽早锁定，把时间留给节奏、画面与声音的细部打磨。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="background:rgba(244,123,31,.2);color:#ffb066;">开始合作</span>
+          <h2 id="contactTitle">把你的影像需求告诉我们</h2>
+          <p>无论是品牌形象片、广告投放素材，还是需要持续更新的内容栏目，天橙传媒影视制作都会先听清目标再给方案。项目简报越具体，沟通效率越高。</p>
+        </div>
+        <div class="contact-card">
+          <div class="row"><span>合作邮箱</span><span>hello@tiancheng-media.example</span></div>
+          <div class="row"><span>项目咨询</span><span>400-820-1987</span></div>
+          <div class="row"><span>工作时间</span><span>周一至周六 09:30–19:00</span></div>
+          <div class="row"><span>响应时效</span><span>工作日 4 小时内回复</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>天橙传媒影视制作</strong>
+        <p>专注企业宣传片、广告片、短视频与人物纪实的影像制作团队，从天橙传媒影视制作的创意策划到成片交付全程负责。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#services">制作服务</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务区域</h3>
+        <ul>
+          <li><a href="#contact">上海 · 长三角</a></li>
+          <li><a href="#contact">杭州 · 宁波</a></li>
+          <li><a href="#contact">全国范围外拍</a></li>
+          <li><a href="#contact">远程线上监看</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天橙传媒影视制作 · 保留所有权利</span>
+      <span>影像制作 · 内容拍摄 · 后期包装</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toolbar">
+  <button class="tool-btn" id="copyLink" aria-label="复制当前页面链接" title="复制链接">🔗</button>
+  <button class="tool-btn" id="backTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"天橙传媒影视制作",
+  "description":"天橙传媒影视制作专注企业宣传片、广告片、短视频与人物纪实影像，提供从创意策划、拍摄到后期包装的一站式影视制作服务。",
+  "url":"https://www.tiancheng-media.example/",
+  "email":"hello@tiancheng-media.example",
+  "telephone":"400-820-1987",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "knowsAbout":["企业宣传片","广告片制作","短视频拍摄","影视后期制作","人物纪实"],
+  "sameAs":["https://www.tiancheng-media.example/works"]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 */
+  var btns = document.querySelectorAll('.filter-btn');
+  var works = document.querySelectorAll('#worksGrid .work');
+  var emptyTip = document.getElementById('emptyTip');
+  btns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.dataset.filter;
+      var shown = 0;
+      works.forEach(function(w){
+        var match = (f === 'all' || w.dataset.cat === f);
+        w.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent,10);
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      countEl.textContent = on ? n - 1 : n + 1;
+      showToast(on ? '已取消点赞' : '感谢你的认可！');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动高亮导航 */
+  var links = document.querySelectorAll('nav.primary a');
+  var sections = [];
+  links.forEach(function(a){
+    var el = document.querySelector(a.getAttribute('href'));
+    if(el) sections.push({link:a, el:el});
+  });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(s){
+      if(s.el.offsetTop <= pos) current = s;
+    });
+    links.forEach(function(a){ a.classList.remove('active'); });
+    if(current) current.link.classList.add('active');
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+})();
+</script>
+</body>
+</html>
